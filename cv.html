@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Connor David Flanagan</title>
+<meta name="description" content="CV of Connor David Flanagan: CAD designer and Maths &amp; Statistics student moving into data analysis. North Yorkshire, UK.">
+<link rel="stylesheet" href="style.css">
+<style>
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 22px 0 0; font-size: 15px; }
+  .topbar a { text-decoration: none; }
+  .print-btn {
+    font: inherit; font-size: 14px; cursor: pointer; padding: 7px 14px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  }
+  .print-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .cv-head { padding: 40px 0 28px; }
+  .cv-head h1 { margin-bottom: 8px; }
+  .cv-role { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 14px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: 15px; }
+  .summary { font-size: 18px; margin: 0; }
+  .skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .skill-grid .card h4 { font-size: 16px; margin: 0 0 6px; }
+  .skill-grid .card p { margin: 0; font-size: 15px; }
+  .skill-grid .tags { margin: 8px 0 0; }
+  .timeline .card-top { margin-bottom: 2px; }
+
+  @media print {
+    @page { size: A4; margin: 13mm 14mm; }
+    :root { --bg: #fff; --surface: #fff; --text: #111; --muted: #444; --line: #ccc; --accent: #1f5f4a; }
+    body { font-size: 10.5pt; line-height: 1.35; background: #fff; }
+    .wrap { max-width: none; padding: 0; }
+    .topbar, .no-print { display: none !important; }
+    .card { transform: none !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; background: none !important; break-inside: avoid; }
+    .card::before, .card::after { display: none !important; }
+    .cards, .skill-grid { gap: 8px; }
+    .skill-grid { grid-template-columns: 1fr 1fr; }
+    section { padding: 6px 0; }
+    .card-top { margin-bottom: 0 !important; }
+    .kind { margin: 0 0 2px; }
+    .points { margin-top: 2px; }
+    .cv-head { padding: 0 0 8px; }
+    h1 { font-size: 22pt; margin: 0 0 2px; }
+    .summary { font-size: 10.5pt; }
+    h2 { margin: 0 0 4px; color: #1f5f4a; }
+    .skill-grid .card h4 { margin: 0 0 2px; }
+    .points li { margin: 0 0 2px; }
+    .tags li { border: 0; padding: 0 6px 0 0; color: #111; }
+    a { color: #111; text-decoration: none; }
+    .contact { color: #111; font-size: 10pt; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="topbar">
+    <a href="index.html">← Connor David Flanagan</a>
+    <button class="print-btn" onclick="window.print()">Save as PDF</button>
+  </nav>
+
+  <header class="cv-head">
+    <p class="cv-role">CAD Designer · Maths &amp; Statistics student</p>
+    <h1>Connor David Flanagan</h1>
+    <ul class="contact">
+      <li>North Yorkshire, UK</li>
+      <li><a href="mailto:careers@mr.cdflanagan.com">careers@mr.cdflanagan.com</a></li>
+      <li><a href="https://www.linkedin.com/in/mrcdf">linkedin.com/in/mrcdf</a></li>
+      <li><a href="https://cdflanagan.com">cdflanagan.com</a></li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p class="summary">CAD designer at Balfour Beatty, producing AutoCAD 2D drawings and maintaining, auditing and reconciling the drawing registers for 40+ projects worth over £100m combined. Stage 3 Mathematics and Statistics student with the Open University, with practical R experience and growing SQL and Python skills, now building a public data portfolio using UK MOT records. Looking for a data analyst or data quality role in North Yorkshire, hybrid or remote, full-time alongside evening study.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <article class="card mini">
+        <h4>Statistics</h4>
+        <p>Statistical inference, regression and probability. R for exploratory analysis, visualisation and transforming data. Minitab, wxMaxima.</p>
+      </article>
+      <article class="card mini">
+        <h4>Records &amp; registers</h4>
+        <p>Maintaining, auditing and reconciling drawing registers: catching inconsistencies and anomalies across many live projects.</p>
+      </article>
+      <article class="card mini">
+        <h4>Excel &amp; tools</h4>
+        <p>PivotTables, VLOOKUP, INDEX/MATCH and consistency checks. AutoCAD 2D, Microsoft Office.</p>
+      </article>
+      <article class="card mini">
+        <h4>Currently learning</h4>
+        <p>Building these through my portfolio projects:</p>
+        <ul class="tags"><li>SQL</li><li>Python</li><li>Power BI</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="timeline">
+    <h2>Experience</h2>
+    <div class="cards">
+      <article class="card mini">
+        <div class="card-top"><h4>CAD Designer</h4><span class="when">Feb 2026 – present</span></div>
+        <p class="kind">Balfour Beatty · Power Transmission &amp; Distribution</p>
+        <ul class="points">
+          <li>Produce AutoCAD 2D drawings and check them against engineering requirements.</li>
+          <li>Maintain drawing registers across 40+ projects worth over £100m combined, keeping drawing numbers, revisions and statuses up to date.</li>
+          <li>Audit the registers and reconcile them against the drawings and document management system, investigating inconsistencies and anomalies.</li>
+          <li>Managed CAD priorities independently for about two months while covering a colleague's absence, balancing deadlines across projects.</li>
+        </ul>
+      </article>
+      <article class="card mini">
+        <div class="card-top"><h4>Family Caregiver</h4><span class="when">2019 – 2025</span></div>
+        <p class="kind">North Yorkshire</p>
+        <ul class="points"><li>Provided care and administrative support for a relative while studying part-time, completing a Certificate of Higher Education in Law with Distinction.</li></ul>
+      </article>
+      <article class="card mini">
+        <div class="card-top"><h4>Office Administrator</h4><span class="when">Mar – Sep 2015</span></div>
+        <p class="kind">Balfour Beatty · Utility Solutions</p>
+        <ul class="points">
+          <li>Prepared weekly and monthly payroll data for 70+ employees, meeting processing deadlines.</li>
+          <li>Introduced digital filing that cut the department's paper records by over 80%.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <article class="card mini"><span class="when">Expected 2028</span><h4>BSc (Hons) Mathematics &amp; Statistics</h4><p class="kind">The Open University · Stage 3</p></article>
+      <article class="card mini"><span class="when">2022 · Distinction</span><h4>Certificate of Higher Education in Law</h4><p class="kind">The Open University</p></article>
+      <article class="card mini"><span class="when">2017 · Distinction</span><h4>Diploma in Health, Fitness &amp; Exercise Science</h4><p class="kind">Redcar &amp; Cleveland College</p></article>
+    </div>
+  </section>
+
+  <footer class="no-print">
+    <p>© <span class="y">2026</span> Connor David Flanagan · <a href="mailto:careers@mr.cdflanagan.com">careers@mr.cdflanagan.com</a></p>
+  </footer>
+
+</div>
+<script src="cards.js"></script>
+</body>
+</html>
